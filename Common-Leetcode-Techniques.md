@@ -447,6 +447,14 @@ Create an array from 0 to N
 ```javascript
 [...Array(10).keys()]
 ```
+How to remove an element from the array
+```javascript
+for (let i = 0; i <= nums.length; i++) {
+      if (nums[i] === 0) {
+        nums.splice(i, 1);
+      }
+}
+```
 ___
 ## String methods:
 **slice()** extracts a part of a string and returns the extracted part in a new string.
