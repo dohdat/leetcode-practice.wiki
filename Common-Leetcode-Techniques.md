@@ -505,6 +505,7 @@ str.indexOf("locate");
 
 return 7
 ```
+Time Complexity: O(n)
                               
 Break string into Array
 ```javascript
