@@ -235,8 +235,6 @@ Left-> Right -> Root
   
 <img src="https://user-images.githubusercontent.com/30649150/204592320-ca049928-eadf-4862-a5c0-4652bb76d63c.png" width="300" height="300"/>
 
-  
-#### Recursion
 
 **Question:**
 
