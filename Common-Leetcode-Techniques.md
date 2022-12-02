@@ -460,6 +460,21 @@ How to calculate the sum of an array
 ```javascript
 let total = nums.reduce((a, b) => a + b, 0);
 ```
+How to swap between 2 elements in the array:
+
+**Input:** `nums = [0,1,0,3,12]`
+
+**Output:** `[1,3,12,0,0]`
+
+```javascript
+let index = 0;
+for (let i = 0; i < nums.length; i++) {
+      if (nums[i] !== 0) {
+        [nums[index], nums[i]] = [nums[i], nums[index]];
+        index++;
+      }
+}
+```
 ___
 ## String methods:
 **slice()** extracts a part of a string and returns the extracted part in a new string.
