@@ -455,6 +455,11 @@ for (let i = 0; i <= nums.length; i++) {
       }
 }
 ```
+
+How to calculate the sum of an array
+```javascript
+let total = nums.reduce((a, b) => a + b, 0);
+```
 ___
 ## String methods:
 **slice()** extracts a part of a string and returns the extracted part in a new string.
