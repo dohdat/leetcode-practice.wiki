@@ -344,6 +344,163 @@ var search = function(nums, target) {
 
 ```
 ___
+## Arrays methods:
+Find Intersection of Two Arrays
+  
+**Input:** nums1 = [4,9,5], nums2 = [9,4,9,8,4]
+  
+**Output:** [9,4]
+  
+**Explanation:** [4,9] is also accepted.
+```javascript
+const set_intersection = (set1, set2) => {
+    let output = [];
+    const arr = Array.from(set1)
+    for (let s of arr)
+      if (set2.has(s)) {
+          output.push(s);
+      }
+
+    return output;
+  }
+var intersection = function(nums1, nums2) {
+    let set1 = new Set(nums1);
+    let set2 = new Set(nums2);
+
+    if (set1.size < set2.size) {
+        return set_intersection(set1, set2);
+    }
+    else {
+        return set_intersection(set2, set1);
+    }
+};
+```
+
+The ***pop()*** method removes ***the last element*** from an array:
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.pop();
+
+fruits = ["Banana", "Orange", "Apple"]
+```
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+let fruit = fruits.pop();
+
+fruit = "Mango"
+```
+The **push()** method adds a new element to an array **(at the end)**:
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.push("Kiwi");
+
+fruits = ["Banana", "Orange", "Apple", "Mango", "Kiwi"];
+```
+The **shift()** method removes the first array element and "shifts" all other elements to a lower index.
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.shift();
+
+fruits = ["Orange", "Apple", "Mango"];
+```
+The **unshift()** method adds a new element to an array **(at the beginning)**, and "unshifts" older elements:
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.unshift("Lemon");
+  
+fruits = ["Lemon","Banana", "Orange", "Apple", "Mango"];
+```
+The **concat()** method creates a new array by merging (concatenating) existing arrays:
+```javascript
+const myGirls = ["Cecilie", "Lone"];
+const myBoys = ["Emil", "Tobias", "Linus"];
+
+const myChildren = myGirls.concat(myBoys);
+
+myChildren = Cecilie,Lone,Emil,Tobias,Linus
+```
+The **splice()** method adds new items to an array.
+```javascript
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+fruits.splice(2, 0, "Lemon", "Kiwi");
+
+fruits = Banana, Orange, Lemon, Kiwi, Apple, Mango
+  
+//The first parameter (2) defines the position where new elements should be added (spliced in).
+
+//The second parameter (0) defines how many elements should be removed.
+
+//The rest of the parameters ("Lemon" , "Kiwi") define the new elements to be added.
+```
+
+
+The **slice()** method slices out a piece of an array.
+```javascript
+const fruits = ["Banana", "Orange", "Lemon", "Apple", "Mango"];
+const citrus = fruits.slice(1);
+  
+//This example slices out a part of an array starting from array element 1 ("Orange")
+fruits = Orange, Lemon, Apple, Mango
+```
+
+Create an array from 0 to N
+```javascript
+[...Array(10).keys()]
+```
+___
+## String methods:
+**slice()** extracts a part of a string and returns the extracted part in a new string.
+
+The method takes 2 parameters: start position, and end position (end not included).
+```javascript
+let text = "Apple, Banana, Kiwi";
+let part = text.slice(7, 13);
+
+return Banana
+```
+```javascript
+let text = "Apple, Banana, Kiwi";
+let part = text.slice(7);
+return Banana, Kiwi
+```
+
+The ***indexOf()*** method returns the index of (position of) the first occurrence of a string in a string:
+```javascript
+let str = "Please locate where 'locate' occurs!";
+str.indexOf("locate");
+
+return 7
+```
+                              
+Break string into Array
+```javascript
+let text = "How are you doing today?";
+const myArray = text.split(" ");
+
+Output: ["How","are","you","doing","today?"]
+```
+                              
+Remove the first and last char of a string
+```javascript
+let str = "Hello";
+let newStr = str.slice(1,-1);
+                              
+console.log(newStr);
+Output: "ell"
+```
+                              
+Find the interesection between 2 strings
+```javascript
+let arr1 = ["a","b];
+let arr2 = ["b","a","d"];
+ 
+let filtered = arr1.filter(c => arr2.includes(c));
+console.log(filtered);
+
+Output: ["a","b"]
+                              
+```
+___
 
 ## Big-O Complexity:
 ![image](https://user-images.githubusercontent.com/30649150/205147112-28db06f5-935c-4bc8-9bdf-ac12e3ec121d.png)
@@ -375,6 +532,7 @@ Traversing 2D array
 **O(n!):**
   
 Generating all unrestricted permutations of a partially ordered set
+
 
 
 
