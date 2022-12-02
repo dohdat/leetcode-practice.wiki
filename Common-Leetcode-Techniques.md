@@ -475,6 +475,12 @@ for (let i = 0; i < nums.length; i++) {
       }
 }
 ```
+
+indexOf but skip duplicates element:
+
+`indexOf(searchElement, fromIndex)`
+
+`nums.indexOf(target, i + 1)`
 ___
 ## String methods:
 **slice()** extracts a part of a string and returns the extracted part in a new string.
