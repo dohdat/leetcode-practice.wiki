@@ -11,9 +11,9 @@ Find the _shortest path_ from k to n
 ![image](https://user-images.githubusercontent.com/30649150/204414568-0f596aa8-a850-4463-9fb3-3ed3720709b7.png)
   
   
-**Input:** times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2
+**Input:** `times = [[2,1,1],[2,3,1],[3,4,1]], n = 4, k = 2`
   
-**Output:** 2
+**Output:** `2`
 
 #### Dijkstra (weighted)
   
@@ -124,9 +124,9 @@ Find all possible paths from source to target. Return them in **any order**.
   
 ![image](https://user-images.githubusercontent.com/30649150/204597998-57d77c73-94a9-431d-a805-ecbed876be12.png)
   
-**Input:** graph = [[1,2],[3],[3],[]]
+**Input:** `graph = [[1,2],[3],[3],[]]`
   
-**Output:** [[0,1,3],[0,2,3]]
+**Output:** `[[0,1,3],[0,2,3]]`
   
 **Explanation:** There are two paths: 0 -> 1 -> 3 and 0 -> 2 -> 3.
 
@@ -159,9 +159,9 @@ Return the _minimum cost to make all points connected_. All points are connected
                         
 ![image](https://user-images.githubusercontent.com/30649150/204612578-a5daf822-86a5-41f4-9366-31fe31f68190.png)
                       
-**Input:** points = [[0,0],[2,2],[3,10],[5,2],[7,0]]
+**Input:** `points = [[0,0],[2,2],[3,10],[5,2],[7,0]]`
                         
-**Output:** 20
+**Output:** `20`
                         
 **Explanation: **
                         
@@ -202,9 +202,9 @@ ___
 #### Topological Sort (Cycle Detection):
 Return the correct order you should take to finish all courses. 
   
-**Input:** numCourses = 4, prerequisites = [[1,0],[2,0],[3,1],[3,2]]
+**Input:** `numCourses = 4, prerequisites = [[1,0],[2,0],[3,1],[3,2]]`
   
-**Output:** [0,2,1,3]
+**Output:** `[0,2,1,3]`
   
 **Explanation:** There are a total of 4 courses to take. To take course 3 you should have finished both courses 1 and 2. Both courses 1 and 2 should be taken after you finished course 0.
 So one correct course order is [0,1,2,3]. Another correct ordering is [0,2,1,3].
@@ -267,9 +267,9 @@ Find the _number of connected components_ in the graph.
   
 ![image](https://user-images.githubusercontent.com/30649150/204418053-33fb0980-461a-4923-a4cb-d619aa49542c.png)
   
-**Input:** n = 5, edges = [[0,1],[1,2],[3,4]]
+**Input:** `n = 5, edges = [[0,1],[1,2],[3,4]]`
   
-**Output:** 2
+**Output:** `2`
   
   
 ```javascript
@@ -305,9 +305,9 @@ ___
 
 Given an array of intervals where intervals[i] = [starti, endi], merge all overlapping intervals, and return _an array of the non-overlapping intervals that cover all the intervals in the input._
                         
-**Input:** intervals = [[1,3],[2,6],[8,10],[15,18]]
+**Input:** `intervals = [[1,3],[2,6],[8,10],[15,18]]`
                         
-**Output:** [[1,6],[8,10],[15,18]]
+**Output:** `[[1,6],[8,10],[15,18]]`
                         
 **Explanation:** Since intervals [1,3] and [2,6] overlap, merge them into [1,6].
                         
@@ -339,9 +339,9 @@ Return true _if there is a cycle in the linked list_. Otherwise, return false.
   
 ![image](https://user-images.githubusercontent.com/30649150/204609982-70538f59-4138-4d8f-b2d9-798f59ec8e84.png)
   
-**Input:** head = [3,2,0,-4], pos = 1
+**Input:** `head = [3,2,0,-4], pos = 1`
   
-**Output:** true
+**Output:** `true`
   
 **Explanation:** There is a cycle in the linked list, where the tail connects to the 1st node (0-indexed).
 
@@ -372,9 +372,9 @@ Time complexity: ```O(nlogn)```
   
 Given an integer array nums and an integer k, return the k _most frequent elements_. You may return the answer in **any order**.
 
-**Input:** nums = [1,1,1,2,2,3], k = 2
+**Input:** `nums = [1,1,1,2,2,3], k = 2`
   
-**Output:** [1,2]
+**Output:** `[1,2]`
 
 ```javascript
 var topKFrequent = function(nums, k) {
@@ -410,9 +410,9 @@ Return the closest point to origin.
                         
 <img src="https://user-images.githubusercontent.com/30649150/204942748-91c1faf4-aa71-4914-8af7-191eb1e6ec96.png" width="300" height="300"/>
                         
-**Input:** points = [[1,3],[-2,2]], k = 1
+**Input:** `points = [[1,3],[-2,2]], k = 1`
                         
-**Output:** [[-2,2]]
+**Output:** `[[-2,2]]`
 
 ```javascript
 var kClosest = function(points, k) {
@@ -440,11 +440,11 @@ Greedy is an algo approach that builds up a solution piece by piece, always choo
                         
 Given an integer array nums, find the subarray which has the largest sum and return its sum.
 
-**Input:** nums = [-2,1,-3,4,-1,2,1,-5,4]
+**Input:** `nums = [-2,1,-3,4,-1,2,1,-5,4]`
                         
-**Output:** 6
+**Output:** `6`
                         
-**Explanation:** [4,-1,2,1] has the largest sum = 6.  
+**Explanation:** `[4,-1,2,1] has the largest sum = 6.  `
 ```javascript
 var maxSubArray = function(nums) {
   let res = nums[0];
@@ -465,9 +465,9 @@ ___
   
 Given an integer array nums, return the **length of the longest strictly increasing subsequence**.
 
-**Input:** nums = [10,9,2,5,3,7,101,18]
+**Input:** `nums = [10,9,2,5,3,7,101,18]`
   
-**Output:** 4
+**Output:** `4`
   
 **Explanation:** The longest increasing subsequence is [2,3,7,101], therefore the length is 4.
   
@@ -493,9 +493,9 @@ You are climbing a staircase. It takes n steps to reach the top.
 
 Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?
   
-**Input:** n = 3
+**Input:** `n = 3`
   
-**Output:** 3
+**Output:** `3`
   
 **Explanation:** There are three ways to climb to the top.
   
@@ -532,9 +532,9 @@ Given an m x n board of characters and a list of strings words, return **all wor
                    
 ![image](https://user-images.githubusercontent.com/30649150/204600726-f686a3f4-c7ac-4800-a266-a059e2c2cdb3.png)
                    
-**Input:** board = [["o","a","a","n"],["e","t","a","e"],["i","h","k","r"],["i","f","l","v"]], words = ["oath","pea","eat","rain"]
+**Input:** `board = [["o","a","a","n"],["e","t","a","e"],["i","h","k","r"],["i","f","l","v"]], words = ["oath","pea","eat","rain"]`
                    
-**Output:** ["eat","oath"]
+**Output:** `["eat","oath"]`
 
                    
 <details>
@@ -599,9 +599,9 @@ ___
 ## Bit Manipulation:
 Write a function that takes an unsigned integer and returns the number of '1' bits it has.
 
-**Input:** n = 00000000000000000000000000001011
+**Input:** `n = 00000000000000000000000000001011`
   
-**Output:** 3
+**Output:** `3`
   
 **Explanation:** The input binary string 00000000000000000000000000001011 has a total of three '1' bits.
   
