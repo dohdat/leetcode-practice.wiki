@@ -24,9 +24,9 @@
 Given an array nums of distinct integers, return all the possible permutations. You can return the answer in any order.
 
 
-**Input:** nums = [1,2,3]
+**Input:** `nums = [1,2,3]`
 
-**Output:** [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]
+**Output:** `[[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]`
 
 
 
@@ -64,9 +64,9 @@ ___
 
 Given a string s, find the _length of the longest substring without repeating characters_.
 
-**Input:** s = "abcabcbb"
+**Input:** `s = "abcabcbb"`
 
-**Output:** 3
+**Output:** `3`
 
 **Explanation:** The answer is "abc", with the length of 3.
   
@@ -96,9 +96,9 @@ ___
 
 Decode this string.
   
-**Input:** s = "3[a]2[bc]"
+**Input:** `s = "3[a]2[bc]"`
   
-**Output:** "aaabcbc"
+**Output:** `"aaabcbc"`
  
 
   
@@ -130,9 +130,9 @@ ___
 
 Determine valid parentheses.
 
-**Input:** s = "()[]{}"
+**Input:** `s = "()[]{}"`
 
-**Output:** true
+**Output:** `true`
 
 ```javascript
 var isValid = function(s) {   
@@ -166,11 +166,11 @@ Return the _maximum amount of water a container can store_.
   
 ![image](https://user-images.githubusercontent.com/30649150/204601200-bcc4e2e8-6186-4d7f-b37e-489725210212.png)
   
-**Input:** height = [1,8,6,2,5,4,8,3,7]
+**Input:** `height = [1,8,6,2,5,4,8,3,7]`
   
-**Output:** 49
+**Output:** `49`
   
-**Explanation:** The above vertical lines are represented by array [1,8,6,2,5,4,8,3,7]. In this case, the max area of water (blue section) the container can contain is 49.
+**Explanation:** `The above vertical lines are represented by array [1,8,6,2,5,4,8,3,7]. In this case, the max area of water (blue section) the container can contain is 49.`
   
 ```javascript
 var maxArea = function(height) {
@@ -197,9 +197,9 @@ Given the root of a binary tree, return the level order traversal of its nodes' 
   
 ![image](https://user-images.githubusercontent.com/30649150/204590605-7587d0a6-f9be-47e2-be27-42ad32de2f28.png)
   
-**Input:** root = [3,9,20,null,null,15,7]
+**Input:** `root = [3,9,20,null,null,15,7]`
   
-**Output:** [[3],[9,20],[15,7]]
+**Output:** `[[3],[9,20],[15,7]]`
   
   
 ```javascript
@@ -242,17 +242,17 @@ Find the total sum of all root-to-leaf numbers. A **leaf** node is a node with n
   
 ![image](https://user-images.githubusercontent.com/30649150/204594786-e9473ae0-b2c2-4c0b-8f64-d25ec1f56461.png)
   
-**Input:** root = [1,2,3] 
+**Input:** `root = [1,2,3] `
   
-**Output:** 25
+**Output:** `25`
   
 **Explanation:** 
   
-The root-to-leaf path 1->2 represents the number 12.
+`The root-to-leaf path 1->2 represents the number 12.`
   
-The root-to-leaf path 1->3 represents the number 13.
+`The root-to-leaf path 1->3 represents the number 13.`
   
-Therefore, sum = 12 + 13 = 25. 
+`Therefore, sum = 12 + 13 = 25. `
 
 ```javascript
 var sumNumbers = function(root) {
@@ -282,7 +282,7 @@ Find the number of islands in a grid.
 
 ![image](https://user-images.githubusercontent.com/30649150/204641606-8eeb52bb-467d-418e-9f02-3be2f8e4e17d.png)
 
-**Output:** 3
+**Output:** `3`
 
 ```javascript
 var numIslands = function(grid) {
@@ -317,11 +317,11 @@ ___
 
 Find if target exists in array. You must write an algorithm with _**O(log n)**_ time complexity.
   
-**Input:** nums = [-1,0,3,5,9,12], target = 9
+**Input:** `nums = [-1,0,3,5,9,12], target = 9`
   
-**Output:** 4
+**Output:** `4`
   
-**Explanation:** 9 exists in nums and its index is 4
+**Explanation:** `9 exists in nums and its index is 4`
   
   
 ```javascript
@@ -347,9 +347,9 @@ ___
 ## Arrays methods:
 Find Intersection of Two Arrays
   
-**Input:** nums1 = [4,9,5], nums2 = [9,4,9,8,4]
+**Input:** `nums1 = [4,9,5], nums2 = [9,4,9,8,4]`
   
-**Output:** [9,4]
+**Output:** `[9,4]`
   
 **Explanation:** [4,9] is also accepted.
 ```javascript
