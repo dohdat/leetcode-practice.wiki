@@ -501,6 +501,149 @@ Output: ["a","b"]
                               
 ```
 ___
+## Sets, Maps:
+#### Sets
+Creates a new Set
+```javascript
+new Set()
+const myArray = ["a","b","c"];
+const letters = new Set(myArray);
+```
+Adds a new element to the Set
+```javascript
+letters.add("a");
+```
+Removes an element from a Set
+```javascript
+letters.delete("a");
+```
+Returns true if a value exists in the Set
+```javascript
+let res = letters.has("a");
+
+res = true
+```
+Returns the number of elements in a Set
+```javascript
+const myArray = ["a","b","c"];
+const letters = new Set(myArray);
+let size = letters.size;
+
+size = 3
+```
+#### Maps
+Creates a new Map
+```javascript
+const fruits = new Map();
+```
+Sets the value for a key in a Map
+```javascript
+const preMap = new Map();
+
+for (let [crs, pre] of prerequisites) {
+    preMap.set(crs, (preMap.get(crs) || []).concat(pre));
+}
+```
+Gets the value for a key in a Map
+```javascript
+const fruits = new Map();
+
+// Set Map Values
+fruits.set("apples", 500);
+fruits.get("apples");    // Returns 500
+```
+Removes a Map element specified by the key
+```javascript
+fruits.delete("apples");
+```
+Returns true if a key exists in a Map
+```javascript
+fruits.has("apples");
+```
+How to iterate through a hashmap
+```javascript
+for(let [key, val] of preMap) {
+  console.log(key);
+  console.log(val);
+}
+```
+Returns the number of elements in a Map
+```javascript
+console.log(fruits.size);
+```
+___
+## Sets, Maps:
+#### Sets
+Creates a new Set
+```javascript
+new Set()
+const myArray = ["a","b","c"];
+const letters = new Set(myArray);
+```
+Adds a new element to the Set
+```javascript
+letters.add("a");
+```
+Removes an element from a Set
+```javascript
+letters.delete("a");
+```
+Returns true if a value exists in the Set
+```javascript
+let res = letters.has("a");
+
+res = true
+```
+Returns the number of elements in a Set
+```javascript
+const myArray = ["a","b","c"];
+const letters = new Set(myArray);
+let size = letters.size;
+
+size = 3
+```
+#### Maps
+Creates a new Map
+```javascript
+const fruits = new Map();
+```
+Sets the value for a key in a Map
+```javascript
+const preMap = new Map();
+
+for (let [crs, pre] of prerequisites) {
+    preMap.set(crs, (preMap.get(crs) || []).concat(pre));
+}
+```
+Gets the value for a key in a Map
+```javascript
+const fruits = new Map();
+
+// Set Map Values
+fruits.set("apples", 500);
+fruits.get("apples");    // Returns 500
+```
+Removes a Map element specified by the key
+```javascript
+fruits.delete("apples");
+```
+Returns true if a key exists in a Map
+```javascript
+fruits.has("apples");
+```
+How to iterate through a hashmap
+```javascript
+for(let [key, val] of preMap) {
+  console.log(key);
+  console.log(val);
+}
+```
+Returns the number of elements in a Map
+```javascript
+console.log(fruits.size);
+```
+
+___
 
 ## Big-O Complexity:
 ![image](https://user-images.githubusercontent.com/30649150/205147112-28db06f5-935c-4bc8-9bdf-ac12e3ec121d.png)
