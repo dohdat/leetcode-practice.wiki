@@ -345,6 +345,14 @@ var search = function(nums, target) {
 ```
 ___
 ## Arrays methods:
+Get the index in a for let loop:
+
+```javascript
+for (let [i,w] of words.entries()) {
+
+}
+```
+
 Find Intersection of Two Arrays
   
 **Input:** `nums1 = [4,9,5], nums2 = [9,4,9,8,4]`
