@@ -344,6 +344,10 @@ var search = function(nums, target) {
 
 ```
 ___
+## Linked List:
+
+
+___
 ## Arrays methods:
 Get the index in a for let loop:
 
