@@ -346,6 +346,35 @@ var search = function(nums, target) {
 ___
 ## Linked List:
 
+How to traverse a linked list:
+
+```javascript
+const arr = [];
+let head = linkedList;
+
+while (head !== null) {
+  arr.push(head.val);
+  head = head.next;
+}
+
+console.log(arr);
+// [5, 3, 10]
+```
+
+#### Linked list cycle
+
+```javascript
+var hasCycle = function(head) {
+  let slow = head;
+  let fast = head;
+  while (fast && fast.next) {
+    slow = slow.next;
+    fast = fast.next.next;
+    if (slow === fast) return true;
+  }
+  return false;
+};
+```
 
 ___
 ## Arrays methods:
