@@ -278,7 +278,7 @@ ___
 
 **Question:**
 
-Find the number of islands in a grid.
+#### Find the number of islands in a grid.
 
 ![image](https://user-images.githubusercontent.com/30649150/204641606-8eeb52bb-467d-418e-9f02-3be2f8e4e17d.png)
 
