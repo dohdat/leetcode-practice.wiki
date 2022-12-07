@@ -39,9 +39,9 @@ ___
   
 ___
 
-## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/FrontEnd.md) 
+## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/FrontEnd.md) 
 
-## [Unit Testing](https://github.com/dohdat/leetcode-practice/blob/main/UnitTesting.md)
+## [Unit Testing](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/UnitTesting.md)
 
-## [Back End](https://github.com/dohdat/leetcode-practice/blob/main/BackEnd.md)
+## [Back End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/BackEnd.md)
   
