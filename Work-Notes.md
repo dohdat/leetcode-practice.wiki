@@ -28,7 +28,7 @@ const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ?
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
 ___
-## Splunk Terms
+## Terms
 
 **KPI:**  Key Performance Indicator
   
