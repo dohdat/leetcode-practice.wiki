@@ -399,6 +399,33 @@ var hasCycle = function(head) {
 };
 ```
 
+**Middle of the Linked List**
+
+Traverse the linked list once with a temp variable to get the len of the linked list.
+
+Traverse the head again, stop once we get to the middle. 
+
+```javascript
+var middleNode = function(head) {
+    if(head === null) return null;
+    let temp = head;
+    let len = 0;
+    while(temp !== null) {
+        len++;
+        temp = temp.next;
+    }
+    let mid = Math.floor(len/2);
+    let counter = 0;
+    while(head !== null) {
+        if(counter === mid) {
+            return head;
+        }
+        counter++;
+        head = head.next;
+    }
+};
+```
+
 ___
 ## Arrays methods:
 Get the index in a for let loop:
