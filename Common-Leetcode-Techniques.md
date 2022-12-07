@@ -274,6 +274,29 @@ var sumNumbers = function(root) {
   return answer;
 };
 ```
+
+**Question**
+
+Merge 2 binary trees.
+
+![image](https://user-images.githubusercontent.com/30649150/206266179-1841cbb8-bc5b-4881-b305-ce122114f08a.png)
+
+
+**Input:** root1 = [1,3,2,5], root2 = [2,1,3,null,4,null,7]
+
+**Output:** [3,4,5,5,4,null,7]
+
+```javascript
+var mergeTrees = function(t1, t2) {
+    if(!t1 && !t2) return null;
+    const root = new TreeNode((t1?.val || 0) + (t2?.val || 0));
+    root.left = mergeTrees(t1?.left, t2?.left);
+    root.right = mergeTrees(t1?.right, t2?.right);
+    return root;
+};
+
+```
+
 ___
 
 **Question:**
