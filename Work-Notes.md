@@ -6,6 +6,7 @@
 
 1 sprint is 2 weeks
 
+---
 **What is a user story?**
 
 A user story is the smallest unit of work in an agile framework.
