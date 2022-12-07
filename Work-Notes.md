@@ -30,8 +30,6 @@ const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresho
 ___
 ## Splunk Terms
 
-<details>
-  
 **KPI:**  Key Performance Indicator
   
 **Types of KPI Source:**
@@ -39,16 +37,11 @@ ___
 - Data Model: Use Splunk Data Models to define a search.
 - Shared Base Search: Use a shared base search configuration to define a search.
   
-</details>
-
 ___
 
 ## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/FrontEnd.md) 
 
 ## [Unit Testing](https://github.com/dohdat/leetcode-practice/blob/main/UnitTesting.md)
 
-
-## Back End
+## [Back End](https://github.com/dohdat/leetcode-practice/blob/main/BackEnd.md)
   
-<details>
-  </details>
