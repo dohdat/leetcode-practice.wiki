@@ -13,7 +13,7 @@ A user story is the smallest unit of work in an agile framework.
 **What is an epic?**
 
 Epics are large bodies of work that can be broken down into a number of smaller tasks (called stories).
-
+___
 ## Things to check before MR
 
 
@@ -26,7 +26,7 @@ Use **gettext()** for string
 const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity');
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
-
+___
 ## Splunk Terms
 
 <details>
@@ -39,6 +39,8 @@ const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresho
 - Shared Base Search: Use a shared base search configuration to define a search.
   
 </details>
+
+___
 
 ## Front End 
 
@@ -110,7 +112,9 @@ ___
 
 https://www.youtube.com/watch?v=5jdSyLtoFKE
 
+
 ___
+
 
 **When things fail:** [How to uninstall Splunk](https://docs.splunk.com/Documentation/Splunk/9.0.2/Installation/UninstallSplunk#:~:text=Uninstall%20Splunk%20Enterprise%20manually&text=Stop%20Splunk%20Enterprise.,-%24SPLUNK_HOME%2Fbin%2F&text=Find%20and%20kill%20any%20lingering,%22splunk%22%20in%20their%20name.&text=Remove%20the%20Splunk%20Enterprise%20installation%20directory%2C%20%24SPLUNK_HOME%20.&text=You%20can%20also%20remove%20the,the%20folder%20into%20the%20Trash.)
 ___
@@ -192,7 +196,17 @@ $HOME/Library/Python/2.7/lib/python/site-packages:\
 ```
   
 </details>
-  
+
+___ 
+## Unit Testing
+
+<details>
+
+</details>
+
+___
+
+
 ## Back End
   
 <details>
