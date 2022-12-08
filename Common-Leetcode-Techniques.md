@@ -426,6 +426,34 @@ var middleNode = function(head) {
 };
 ```
 
+****Remove the Nth node from the end of list****
+
+_Maintain two pointers and update one with a delay of n steps._
+
+![image](https://user-images.githubusercontent.com/30649150/206540950-c7cbd144-4a86-4420-b66e-a4cab390baa6.png)
+
+**Input:** `head = [1,2,3,4,5], n = 2`
+
+**Output:** ``[1,2,3,5]``
+
+```javascript
+var removeNthFromEnd = function(head, n) {
+    let dummy = new ListNode(0, head);
+    let left = dummy;
+    let right = head;
+    while(n > 0 && right) {
+        right = right.next;
+        n--;
+    }
+    while(right) {
+        left = left.next;
+        right = right.next;
+    }
+    left.next = left.next.next;
+    return dummy.next;
+};
+```
+
 ___
 ## Arrays methods:
 Get the index in a for let loop:
