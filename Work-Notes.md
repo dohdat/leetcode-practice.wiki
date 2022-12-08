@@ -20,13 +20,18 @@ ___
 
 **Params/returns** for all the functions that I added?
 
-**Unit tests** for all the js files?
+Create **Unit tests** for all the js files?
 
 Use **gettext()** for string
 ```javascript
 const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity');
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
+---
+
+Chrome debug is corrupted?
+
+https://github.com/natkuhn/Chrome-debug/
 ___
 ## Terms
 
