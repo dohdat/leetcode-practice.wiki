@@ -3,6 +3,23 @@ ___
 
 #### Vertex vs Edge
 ![image](https://user-images.githubusercontent.com/30649150/204603322-a7cc9c31-f8e6-4567-8a23-b07e4d121102.png)
+#### Indegree && Outdegree
+
+```javascript
+var findJudge = function(n, trust) {
+  let trustCounts = new Array(n + 1).fill(0);
+  for (let [a, b] of trust) {
+    trustCounts[a]--;
+    trustCounts[b]++;
+  }
+  for (let i = 1; i < trustCounts.length; i++) {
+    if (trustCounts[i] === n - 1) {
+      return i;
+    }
+  }
+  return -1;
+};
+```
 
 #### Shortest Path:
   
