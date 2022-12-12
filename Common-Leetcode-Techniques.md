@@ -581,6 +581,22 @@ var removeNthFromEnd = function(head, n) {
 };
 ```
 
+#### Reverse a linked list
+
+![image](https://learnersbucket.com/wp-content/uploads/2019/08/reverse-linked-list.gif)
+
+```javascript
+var reverseList = function(head) {
+  let prev = null;
+  let cur = head;
+  while (cur) {
+    [cur.next, prev, cur] = [prev, cur, cur.next];
+  }
+  return prev;
+};
+
+```
+
 ___
 ## Arrays methods:
 Get the index in a for let loop:
