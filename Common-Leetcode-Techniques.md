@@ -500,7 +500,7 @@ var hasCycle = function(head) {
 };
 ```
 
-**Middle of the Linked List**
+#### Middle of the Linked List
 
 Traverse the linked list once with a temp variable to get the len of the linked list.
 
