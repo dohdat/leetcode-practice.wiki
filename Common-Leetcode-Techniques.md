@@ -527,6 +527,32 @@ var middleNode = function(head) {
 };
 ```
 
+#### Merge 2 sorted LinkedList
+
+**Input:** `list1 = [1,2,4], list2 = [1,3,4]`
+
+**Output:** `[1,1,2,3,4,4]`
+
+```javascript
+var mergeTwoLists = function(l1, l2) {
+  const head = new ListNode(null);
+  let cur = head;
+  while (l1 && l2) {
+    if (l1.val < l2.val) {
+      cur.next = l1;
+      l1 = l1.next;
+    } else {
+      cur.next = l2;
+      l2 = l2.next;
+    }
+    cur = cur.next;
+  }
+  cur.next = l1 || l2;
+  return head.next;
+};
+
+```
+
 ****Remove the Nth node from the end of list****
 
 _Maintain two pointers and update one with a delay of n steps._
