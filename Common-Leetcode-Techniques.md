@@ -632,6 +632,7 @@ var reverseList = function(head) {
 
 ___
 ## Arrays methods:
+
 Get the index in a for let loop:
 
 ```javascript
@@ -778,6 +779,16 @@ indexOf but skip duplicates element:
 `nums.indexOf(target, i + 1)`
 ___
 ## String methods:
+
+Check if a char is not a number
+
+```javascript
+for (let c of s) {
+    if (isNaN(c)) {
+      console.log("Not a number");
+    }
+}
+```
 **slice()** extracts a part of a string and returns the extracted part in a new string.
 
 The method takes 2 parameters: start position, and end position (end not included).
