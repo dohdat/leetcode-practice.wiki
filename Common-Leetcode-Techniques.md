@@ -21,6 +21,8 @@
 </details>
 
 ## Backtracking:
+
+#### Permutations
 Given an array nums of distinct integers, return all the possible permutations. You can return the answer in any order.
 
 
@@ -51,6 +53,37 @@ var permute = function(nums) {
     }
   }
   backtrack();
+  return res;
+};
+```
+
+#### Combinations
+
+No Duplicates
+
+**Input:** `n = 4, k = 2`
+
+**Output:** `[[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]]`
+
+```javascript
+var combine = function(n, k) {
+  let res = [];
+  let cur = new Set();
+  function backtrack(index) {
+    if (cur.size === k) {
+      res.push([...cur]);
+      return;
+    }
+    for (let i = index; i <= n; i++) {
+      if (cur.has(i)) {
+        continue;
+      }
+      cur.add(i);
+      backtrack(i + 1);
+      cur.delete(i);
+    }
+  }
+  backtrack(1);
   return res;
 };
 ```
