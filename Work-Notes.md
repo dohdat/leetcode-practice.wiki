@@ -6,6 +6,11 @@
 
 1 sprint is 2 weeks
 
+### Hardening cycle
+
+A Hardening Sprint is defined as a sprint focused on “catching up” on technical test debt and readying a Scrum-produced release. In this case, it typically _**focuses on completing testing activities such as integration, system, and full regression testing**_. 
+
+
 ---
 **What is a user story?**
 
