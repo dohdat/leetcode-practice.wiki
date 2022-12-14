@@ -503,6 +503,34 @@ var lengthOfLIS = function(nums) {
     return Math.max(...dp);
 };
 ```
+
+#### House Robber
+
+**Input:** `nums = [1,2,3,1]`
+
+**Output:** `4`
+
+`Explanation: Rob house 1 (money = 1) and then rob house 3 (money = 3).`
+
+`Total amount you can rob = 1 + 3 = 4.`
+
+```javascript
+var rob = function(nums) {
+  let n = nums.length;
+  if (nums === null || n === 0) {
+    return 0;
+  }
+  let dp = new Array(n);
+  dp[0] = nums[0];
+  dp[1] = Math.max(nums[0], nums[1]);
+  for (let i = 2; i < n; i++) {
+    dp[i] = Math.max(dp[i - 2] + nums[i], dp[i - 1]);
+  }
+  return dp[n - 1];
+};
+```
+
+
 ___
 ## Bottom-up DP:
   
