@@ -633,6 +633,16 @@ var reverseList = function(head) {
 ___
 ## Arrays methods:
 
+How to create a 2D array:
+
+```javascript
+var minFallingPathSum = function(matrix) {
+  let rows = matrix.length;
+  let cols = matrix[0].length;
+  let arr = new Array(rows).fill().map(() => Array(cols));
+};
+```
+
 Get the index in a for let loop:
 
 ```javascript
