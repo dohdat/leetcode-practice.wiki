@@ -32,6 +32,8 @@ Use **gettext()** for string
 const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity');
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
+
+If there are text areas, calling APIs, make sure to add debounce function to reduce REST calls. 
 ---
 
 Chrome debug is corrupted?
