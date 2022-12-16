@@ -23,17 +23,17 @@ ___
 ## Things to check before MR
 
 
-**Params/returns** for all the functions that I added?
+* **Params/returns** for all the functions that I added?
 
-Create **Unit tests** for all the js files?
+* Create **Unit tests** for all the js files?
 
-Use **gettext()** for string
+* Use **gettext()** for string
 ```javascript
-const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity');
+const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity'); 
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
 
-If there are text areas, calling APIs, make sure to add debounce function to reduce REST calls. 
+* If there are text areas, calling APIs, make sure to add debounce function to reduce REST calls. 
 
 ---
 
