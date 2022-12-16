@@ -34,6 +34,7 @@ const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresho
 ```
 
 If there are text areas, calling APIs, make sure to add debounce function to reduce REST calls. 
+
 ---
 
 Chrome debug is corrupted?
