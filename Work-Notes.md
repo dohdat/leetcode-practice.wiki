@@ -55,6 +55,15 @@ How to re-run a pipeline?
 
 ![image](https://user-images.githubusercontent.com/30649150/211437705-3753a0e8-72f8-49ee-b81c-ce254119209f.png)
 
+**Merge branch with develop?**
+
+* checkout develop
+* pull
+* checkout target branch
+* merge develop 
+* resolve any conflicts
+* sync
+
 ___
 
 ## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/FrontEnd.md) 
