@@ -50,7 +50,11 @@ ___
 - Ad hoc Search: define your own search to retrieve portion of data.
 - Data Model: Use Splunk Data Models to define a search.
 - Shared Base Search: Use a shared base search configuration to define a search.
-  
+
+How to re-run a pipeline?
+
+![image](https://user-images.githubusercontent.com/30649150/211437705-3753a0e8-72f8-49ee-b81c-ce254119209f.png)
+
 ___
 
 ## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/FrontEnd.md) 
