@@ -64,6 +64,14 @@ How to re-run a pipeline?
 * resolve any conflicts
 * sync
 
+**Asked to revert to develop**
+
+```
+git checkout <target_branch> <file_name>
+
+git checkout develop apps/itsi/appserver/static/js/components/servicedefinition/kpi/alerting/KpiAlertingToggleControl.test.js
+```
+
 ___
 
 ## [Front End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/FrontEnd.md) 
