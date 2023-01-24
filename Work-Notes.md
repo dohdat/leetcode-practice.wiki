@@ -64,7 +64,7 @@ How to re-run a pipeline?
 * resolve any conflicts
 * sync
 
-**Asked to revert to develop**
+**Asked to revert to develop/branch**
 
 ```
 git checkout <target_branch> <file_name>
