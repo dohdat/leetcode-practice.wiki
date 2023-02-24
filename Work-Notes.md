@@ -1,3 +1,25 @@
+## Things to check before raising MR
+
+* Use absolute paths. [Alias file](https://cd.splunkdev.com/it-markets/app-itsi/-/blob/develop/build.config.js#L120)
+   * We should not import like - `./SomeComponent.js or ../../SomeComponent.js`
+   * We should import like - `RootDir/SubDir/SomeDir/SomeComponent.js`
+   * For Service Sandbox, use `AppSrc/service-sandbox/`
+* Resolve console errors in browser
+* Comments everything
+   * Functions
+   * Doc string
+   * Props
+* Separate between import (libraries, utils, other components)
+* Create functional components (React Hooks), not class.
+* Move any constants variables into `constants.js`
+* Use **gettext()** for string
+```javascript
+const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity'); 
+const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
+```
+* Unit tests (3-4 tests for each file)
+* WDIO tests
+---
 **Common agile development terms**
 
 1 story point = 1 day/work
@@ -20,23 +42,6 @@ A user story is the smallest unit of work in an agile framework.
 
 Epics are large bodies of work that can be broken down into a number of smaller tasks (called stories).
 ___
-## Things to check before MR
-
-
-* **Params/returns** for all the functions that I added?
-
-* Create **Unit tests** for all the js files?
-
-* Use **gettext()** for string
-```javascript
-const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity'); 
-const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
-```
-
-* If there are text areas, calling APIs, make sure to add debounce function to reduce REST calls. 
-* Remove unused comments 
-
----
 
 Chrome debug is corrupted?
 
@@ -71,6 +76,8 @@ git checkout <target_branch> <file_name>
 
 git checkout develop apps/itsi/appserver/static/js/components/servicedefinition/kpi/alerting/KpiAlertingToggleControl.test.js
 ```
+
+
 
 ___
 
