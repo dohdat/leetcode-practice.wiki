@@ -17,6 +17,7 @@
 const thresholdType = configSettingsModel.get('threshold_config_is_aggregate') ? gettext('Aggregate') : gettext('Entity'); 
 const title = sprintf(gettext('Preview %(thresholdType)s Thresholds'), { thresholdType });
 ```
+* Add new test files to mapping file: `test/cicd/itsi-feature-test-mapping.csv`
 * Unit tests (min 3-4 tests for each created file)
 * WDIO tests
 ---
