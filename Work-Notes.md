@@ -88,3 +88,39 @@ ___
 ## [Back End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/BackEnd.md)
 
 [Cold Turkey Pro](https://github.com/arv-anshul/ColdTurkeyBlocker-Pro)
+
+Merge Request Template
+
+Related to ITSI-28647
+
+## Details:
+- Added a common component for the selectable list with load more items on scroll capability.
+- Added dependencies modal containing the services lister and KPIs table views
+- Connected the sidepanel's add dependency button to the modal
+- On selecting new services from the add dependency modal
+  - New dependent services will be shown in the table of the side panel
+  - The topology will be updated as per the new dependency configuration
+- Handled the cyclic dependency prevention case
+- Added unit tests
+- Refactoring
+  - Improved the sandbox footer positioning
+  - Added missing unit tests
+  - Fixed existing unit tests
+  - Fixed existing warnings and errors around sandbox code
+  - Added missing doc strings
+
+## Example:
+- ![image](https://user-images.githubusercontent.com/30649150/222600756-48d0cfb2-4679-4699-9ab3-e18497eed5fa.png)
+
+## Test instance:
+```
+===============================================================================
+====  ORCA               || Splunk Orchestration and Automation
+===============================================================================
+====  User                          :: mpawar
+====  Deployment id                 :: mpawar2303021755007polw
+====  Splunk Instance (running)     :: Container Name         mpawar2303021755007polw-so1-1
+====                                :: Splunkweb              http://10.225.7.40:8000 (default: admin/Chang3d!)
+====                                :: Splunkd                https://10.225.7.40:8089
+===============================================================================
+```
