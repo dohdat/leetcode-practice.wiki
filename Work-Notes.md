@@ -125,3 +125,5 @@ Related to ITSI-28647
 ====                                :: Splunkd                https://10.225.7.40:8089
 ===============================================================================
 ```
+
+[admin:Chang3d!](http://10.214.35.206:8000/en-US/app/itsi/service_sandbox?id=default_itsi_sandbox)
