@@ -280,39 +280,43 @@ A Union-Find data structure is to maintain a set of elements partitioned into a 
 
 **Question:**
   
-Find the _number of connected components_ in the graph.
+Find if Path Exists in Graph
   
-![image](https://user-images.githubusercontent.com/30649150/204418053-33fb0980-461a-4923-a4cb-d619aa49542c.png)
+![image](https://user-images.githubusercontent.com/30649150/227067268-58bfd547-b7a0-48e4-bd80-41a69c549e62.png)
   
-**Input:** `n = 5, edges = [[0,1],[1,2],[3,4]]`
+**Input:** `n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2`
   
-**Output:** `2`
+**Output:** `true`
   
   
 ```javascript
-var countComponents = function(n, edges) {
-  let arr = [];
-  for (let i = 0; i < n; i++) {
-    arr.push(i);
+var validPath = function(n, edges, source, destination) {
+  let parent = new Array(n);
+  for (let i = 0; i < parent.length; i++) {
+    parent[i] = i;
   }
 
-  function find(n) {
-    let p = arr[n];
-    while (p !== arr[p]) {
-      p = arr[p];
+  function find(a) {
+    while (parent[a] !== a) {
+      parent[a] = parent[parent[a]];
+      a = parent[a];
     }
-    return p;
+    return a;
   }
 
-  for (let [src, dst] of edges) {
-    let p1 = find(src);
-    let p2 = find(dst);
-    if (p1 !== p2) {
-      arr[p1] = arr[p2];
-      n--;
+  function union(a, b) {
+    const rootA = find(a);
+    const rootB = find(b);
+    if (rootA !== rootB) {
+      parent[rootA] = rootB;
     }
   }
-  return n;
+
+  for (let [a, b] of edges) {
+    union(a, b);
+  }
+
+  return find(source) === find(destination);
 };
 ```
 **Time Complexity:**  O(log n)
