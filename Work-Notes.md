@@ -127,3 +127,7 @@ Related to ITSI-28647
 ```
 ## Test instance:
 [admin:Chang3d!](http://10.214.35.206:8000/en-US/app/itsi/service_sandbox?id=default_itsi_sandbox)
+
+## REST Call to enable Service Sandbox
+
+curl -k -u admin:Chang3d! https://localhost:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
