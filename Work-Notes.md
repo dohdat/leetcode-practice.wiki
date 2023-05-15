@@ -130,4 +130,4 @@ Related to ITSI-28647
 
 ## REST Call to enable Service Sandbox
 
-curl -k -u admin:Chang3d! https://localhost:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
+curl -k -u admin:Chang3d! https://10.225.116.3:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
