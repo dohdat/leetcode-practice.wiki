@@ -1,3 +1,13 @@
+
+#### Sort hashmap by value
+
+```javascript
+const mapSort1 = new Map([...myMap.entries()].sort((a, b) => b[1] - a[1]));
+console.log(mapSort1);
+
+// Map(4) {"c" => 4, "a" => 3, "d" => 2, "b" => 1}
+```
+
 #### Indegree && Outdegree
 
 ```javascript
