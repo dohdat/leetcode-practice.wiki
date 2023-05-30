@@ -111,7 +111,7 @@ Related to ITSI-28647
   - Added missing doc strings
 
 ## Example:
-- ![image](https://user-images.githubusercontent.com/30649150/222600756-48d0cfb2-4679-4699-9ab3-e18497eed5fa.png)
+- ![image](https://user-images.githubusercontent.com/30649150/222600756-48d0cfb2-4679-4699-9ab3-e18497eed5fa.png){width=900}
 
 ## Test instance:
 ```
