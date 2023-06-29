@@ -88,6 +88,8 @@ ___
 
 ## [Back End](https://github.com/dohdat/leetcode-practice/blob/main/MyNotes/BackEnd.md)
 
+## [Code Reviews Checklist](https://github.com/dohdat/leetcode-practice/wiki/Code-Reviews-Checklist)
+
 [Cold Turkey Pro](https://github.com/arv-anshul/ColdTurkeyBlocker-Pro)
 
 Merge Request Template
