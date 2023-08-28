@@ -38,4 +38,4 @@
 ### Version Control:
 * Has the code been properly committed and pushed to version control?
 * Are there any unused or commented-out code that should be removed?
-* Are there any merge conflicts or issues related to version control?
+
