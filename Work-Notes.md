@@ -131,8 +131,9 @@ Related to ITSI-28647
 
 [admin:Chang3d!] (http://10.214.35.206:8000/en-US/app/itsi/service_sandbox?id=default_itsi_sandbox)
 ## Additional WDIO config for the CICD pipeline:
-wdio_test: premergeTeams postmergeTeams
-
+Additional WDIO tests to run
+wdio_test: premergeServiceSandbox postmergeServiceSandbox
+wdio_test: ALL_TESTS
 ## REST Call to enable Service Sandbox
 
 curl -k -u admin:Chang3d! https://10.225.116.3:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
