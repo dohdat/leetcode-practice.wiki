@@ -140,4 +140,4 @@ wdio_test: ALL_TESTS
 
 ## REST Call to enable Service Sandbox
 
-curl -k -u admin:Chang3d! https://10.225.116.3:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
+curl -k -u admin:Chang3d! https://10.214.35.206:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
