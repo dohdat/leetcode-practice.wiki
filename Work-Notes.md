@@ -138,6 +138,8 @@ wdio_test: premergeServiceSandbox postmergeServiceSandbox
 
 wdio_test: ALL_TESTS
 
+If feature flag is not enabled in the pipeline, check wdio_test_orca.sh
+
 ## REST Call to enable Service Sandbox
 
 curl -k -u admin:Chang3d! https://10.214.35.206:8089/servicesNS/nobody/itsi/properties/app_common_flags/itsi-service-sandbox -d disabled=0
